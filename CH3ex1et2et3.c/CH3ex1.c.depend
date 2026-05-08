@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1778275998 source:c:\users\lenovo\desktop\language c\ch3ex1.c\main.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+
+1778276150 source:c:\users\lenovo\desktop\language c\ch3ex1et2et3.c\main.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+
